@@ -1,0 +1,48 @@
+body {
+    font-family: "Prosto One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.dez-content {
+    width: 70dvw
+}
+
+.content-list {
+    padding-top: 10dvh;
+    box-sizing: border-box;
+}
+
+.content-item {
+    text-align: right;
+    font-size: 0.5em;
+    line-height: 50px;
+}
+
+@media (max-width: 768px) {
+    .style-9 .center-md {
+        min-height: 0;
+        padding: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .dez-coming-bx {
+        height: 100dvh;
+        display: grid;
+        grid-template-rows: 1fr auto;
+    }
+
+
+
+    .dez-content {
+        width: 100dvw
+    }
+
+    .content-item {
+        text-align: center;
+        font-size: 0.8em;
+        line-height: 30px;
+    }
+}
+
